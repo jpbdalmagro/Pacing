@@ -1,1 +1,1 @@
-Projeto que estou criando tendo como objetivo auxiliar nas funções acadêmicas, como consultar informações sobre uma matéria ou fazer um calendário com as atividades.
+Projeto criado para auxiliar estudantes a gerirem seus estudos, ajudando a identificar próximas aulas e prazos de trabalhos e provas.
